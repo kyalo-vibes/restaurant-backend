@@ -13,5 +13,5 @@ export const AppDataSource = new DataSource({
     database: process.env.DB_NAME || "restaurant_db",
     synchronize: true,
     logging: false,
-    entities: [__dirname + "/../entities/*.ts"],
+    entities: [__dirname + "/../entity/*.{ts,js}"],
 });
